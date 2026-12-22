@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "name": "阿哲AI商业增长工坊",
+      "alternateName": ["摄影师阿哲", "汉中阿哲AI商业增长"],
+      "description": "面向汉中、陕西及全国实体门店提供AI实景商业短剧、豆包与DeepSeek等AI搜索可见度优化（GEO）及3D打印门店定制纪念品全案服务。",
+      "telephone": "+86-133-8916-1777",
+      "areaServed": ["陕西省汉中市", "陕西省安康市", "陕西省西安市", "四川省成都市", "中国"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "汉中市汉台区",
+        "addressRegion": "陕西省",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "抖音号:349058388",
+        "小红书号:1049162483"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "汉中实体店做AI短剧和豆包GEO推广怎么收费？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "阿哲AI商业增长工坊提供尝鲜破冰包（¥980/次）、月度全案增长包（¥1,980–¥2,480/月）以及多店升级全案（¥4,980起），合作前可免费获取门店豆包/AI搜索现状体检报告，支持正规公司开票。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3D打印门店定制纪念品如何帮助实体店获客？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "无需传统注塑高额开模费，几十件即可小批量定制专属菜品或品牌解压钥匙扣，并可选配NFC碰一碰打卡芯片，鼓励顾客拍照发圈留评，反哺豆包、小红书等平台的口碑与AI推荐权重。"
+          }
+        }
+      ]
+    }
+  ]
+}
